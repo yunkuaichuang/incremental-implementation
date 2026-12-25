@@ -19,3 +19,7 @@ Slice a CRUD feature into create, list, edit, delete; each slice ships working e
 MIT — see [LICENSE](LICENSE).
 
 Adapted from `addyosmani/agent-skills` (MIT, Copyright (c) 2025 Addy Osmani).
+
+---
+
+Part of the open skill library maintained at [yunkuaichuang.com](https://yunkuaichuang.com?utm_source=github&utm_medium=readme&utm_campaign=incremental-implementation).
